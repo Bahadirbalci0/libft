@@ -12,9 +12,9 @@
 
 int	ft_atoi(const char *str)
 {
-	int	i;
-	int	result;
-	int	b;
+	int		i;
+	int		result;
+	long	b;
 
 	i = 0;
 	result = 1;
